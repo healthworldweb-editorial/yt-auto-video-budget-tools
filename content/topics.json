@@ -23,7 +23,8 @@
   {
    "id": 4,
    "title": "How much emergency fund do you need first",
-   "status": "pending"
+   "status": "used",
+   "used_at": "2026-12-04T19:52:06Z"
   },
   {
    "id": 5,
