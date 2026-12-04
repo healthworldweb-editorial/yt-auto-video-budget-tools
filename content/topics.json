@@ -1,0 +1,156 @@
+{
+ "channel": "budget-tools",
+ "rules": "Beginner how-to video. Calm, plain, honest. No medical claims; for health topics advise asking a doctor or pharmacist. No invented stats, prices or brand claims. No Shorts. Affiliate link only if a real owned page fits; otherwise none.",
+ "topics": [
+  {
+   "id": 1,
+   "title": "How to make your first monthly budget",
+   "status": "pending"
+  },
+  {
+   "id": 2,
+   "title": "The 50/30/20 rule explained",
+   "status": "pending"
+  },
+  {
+   "id": 3,
+   "title": "How to track spending with a free spreadsheet",
+   "status": "pending"
+  },
+  {
+   "id": 4,
+   "title": "How much emergency fund do you need first",
+   "status": "pending"
+  },
+  {
+   "id": 5,
+   "title": "Envelope budgeting explained for beginners",
+   "status": "pending"
+  },
+  {
+   "id": 6,
+   "title": "How to find subscriptions you forgot about",
+   "status": "pending"
+  },
+  {
+   "id": 7,
+   "title": "Zero-based budgeting in plain words",
+   "status": "pending"
+  },
+  {
+   "id": 8,
+   "title": "How to budget on an irregular income",
+   "status": "pending"
+  },
+  {
+   "id": 9,
+   "title": "Free budgeting apps compared by what they do",
+   "status": "pending"
+  },
+  {
+   "id": 10,
+   "title": "How to set a grocery budget that works",
+   "status": "pending"
+  },
+  {
+   "id": 11,
+   "title": "How to pay off small debts first (snowball) explained",
+   "status": "pending"
+  },
+  {
+   "id": 12,
+   "title": "Avalanche vs snowball debt payoff",
+   "status": "pending"
+  },
+  {
+   "id": 13,
+   "title": "How to build a sinking fund",
+   "status": "pending"
+  },
+  {
+   "id": 14,
+   "title": "How to cut a phone bill without switching quality",
+   "status": "pending"
+  },
+  {
+   "id": 15,
+   "title": "How to plan for annual bills",
+   "status": "pending"
+  },
+  {
+   "id": 16,
+   "title": "What counts as a need vs a want",
+   "status": "pending"
+  },
+  {
+   "id": 17,
+   "title": "How to do a no-spend week",
+   "status": "pending"
+  },
+  {
+   "id": 18,
+   "title": "How to read a bank statement",
+   "status": "pending"
+  },
+  {
+   "id": 19,
+   "title": "How to budget as a couple",
+   "status": "pending"
+  },
+  {
+   "id": 20,
+   "title": "How to budget for a first apartment",
+   "status": "pending"
+  },
+  {
+   "id": 21,
+   "title": "How to track cash spending",
+   "status": "pending"
+  },
+  {
+   "id": 22,
+   "title": "What is net income vs gross income",
+   "status": "pending"
+  },
+  {
+   "id": 23,
+   "title": "How to review a budget every week in 10 minutes",
+   "status": "pending"
+  },
+  {
+   "id": 24,
+   "title": "How to save for a goal with a simple chart",
+   "status": "pending"
+  },
+  {
+   "id": 25,
+   "title": "How to avoid late fees with reminders",
+   "status": "pending"
+  },
+  {
+   "id": 26,
+   "title": "How to budget for holidays and gifts",
+   "status": "pending"
+  },
+  {
+   "id": 27,
+   "title": "What to do when the budget does not balance",
+   "status": "pending"
+  },
+  {
+   "id": 28,
+   "title": "How inflation changes your budget",
+   "status": "pending"
+  },
+  {
+   "id": 29,
+   "title": "How to compare two prices over a year",
+   "status": "pending"
+  },
+  {
+   "id": 30,
+   "title": "How to start saving with small amounts",
+   "status": "pending"
+  }
+ ]
+}
