@@ -29,7 +29,8 @@
   {
    "id": 5,
    "title": "Envelope budgeting explained for beginners",
-   "status": "pending"
+   "status": "used",
+   "used_at": "2026-12-05T06:22:23Z"
   },
   {
    "id": 6,
@@ -155,6 +156,78 @@
    "id": 30,
    "title": "How to start saving with small amounts",
    "status": "pending"
+  },
+  {
+   "id": 31,
+   "title": "How to estimate utility bills for a new home",
+   "status": "pending",
+   "links": false
+  },
+  {
+   "id": 32,
+   "title": "How to separate joint and personal expenses",
+   "status": "pending",
+   "links": false
+  },
+  {
+   "id": 33,
+   "title": "How to pause subscriptions before you travel",
+   "status": "pending",
+   "links": false
+  },
+  {
+   "id": 34,
+   "title": "How to find hidden fees on bank statements",
+   "status": "pending",
+   "links": false
+  },
+  {
+   "id": 35,
+   "title": "How to check your credit report for free",
+   "status": "pending",
+   "links": false
+  },
+  {
+   "id": 36,
+   "title": "How to organize important financial documents",
+   "status": "pending",
+   "links": false
+  },
+  {
+   "id": 37,
+   "title": "How to calculate the cost of eating out",
+   "status": "pending",
+   "links": false
+  },
+  {
+   "id": 38,
+   "title": "How to set up automatic bill payments safely",
+   "status": "pending",
+   "links": false
+  },
+  {
+   "id": 39,
+   "title": "How to prepare your car for winter costs",
+   "status": "pending",
+   "links": false
+  },
+  {
+   "id": 40,
+   "title": "How to track gift card balances easily",
+   "status": "pending",
+   "links": false
+  },
+  {
+   "id": 41,
+   "title": "How to cancel a gym membership politely",
+   "status": "pending",
+   "links": false
+  },
+  {
+   "id": 42,
+   "title": "How to build a basic monthly calendar of bills",
+   "status": "pending",
+   "links": false
   }
  ]
 }
