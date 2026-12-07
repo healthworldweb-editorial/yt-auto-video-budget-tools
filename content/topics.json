@@ -77,7 +77,8 @@
   {
    "id": 13,
    "title": "How to build a sinking fund",
-   "status": "pending"
+   "status": "used",
+   "used_at": "2026-12-07T18:27:39Z"
   },
   {
    "id": 14,
