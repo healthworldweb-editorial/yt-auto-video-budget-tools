@@ -71,7 +71,8 @@
   {
    "id": 12,
    "title": "Avalanche vs snowball debt payoff",
-   "status": "pending"
+   "status": "used",
+   "used_at": "2026-12-07T12:31:09Z"
   },
   {
    "id": 13,
