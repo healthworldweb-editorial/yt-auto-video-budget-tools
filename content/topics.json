@@ -83,7 +83,8 @@
   {
    "id": 14,
    "title": "How to cut a phone bill without switching quality",
-   "status": "pending"
+   "status": "used",
+   "used_at": "2026-12-08T06:25:45Z"
   },
   {
    "id": 15,
@@ -234,6 +235,78 @@
   {
    "id": 42,
    "title": "How to build a basic monthly calendar of bills",
+   "status": "pending",
+   "links": false
+  },
+  {
+   "id": 43,
+   "title": "How to estimate your annual car insurance cost",
+   "status": "pending",
+   "links": false
+  },
+  {
+   "id": 44,
+   "title": "How to spot duplicate charges on your bills",
+   "status": "pending",
+   "links": false
+  },
+  {
+   "id": 45,
+   "title": "How to calculate your hourly pay after taxes",
+   "status": "pending",
+   "links": false
+  },
+  {
+   "id": 46,
+   "title": "How to store financial receipts securely at home",
+   "status": "pending",
+   "links": false
+  },
+  {
+   "id": 47,
+   "title": "How to plan for pet expenses in a monthly budget",
+   "status": "pending",
+   "links": false
+  },
+  {
+   "id": 48,
+   "title": "How to calculate the true cost of a daily coffee",
+   "status": "pending",
+   "links": false
+  },
+  {
+   "id": 49,
+   "title": "How to set up low balance alerts on your bank account",
+   "status": "pending",
+   "links": false
+  },
+  {
+   "id": 50,
+   "title": "How to track library book return dates to avoid fines",
+   "status": "pending",
+   "links": false
+  },
+  {
+   "id": 51,
+   "title": "How to organize your wallet cards to prevent loss",
+   "status": "pending",
+   "links": false
+  },
+  {
+   "id": 52,
+   "title": "How to check your monthly streaming service renewals",
+   "status": "pending",
+   "links": false
+  },
+  {
+   "id": 53,
+   "title": "How to measure your home workspace utility usage",
+   "status": "pending",
+   "links": false
+  },
+  {
+   "id": 54,
+   "title": "How to list your monthly fixed expenses on paper",
    "status": "pending",
    "links": false
   }
