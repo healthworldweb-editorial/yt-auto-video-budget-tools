@@ -95,7 +95,8 @@
   {
    "id": 16,
    "title": "What counts as a need vs a want",
-   "status": "pending"
+   "status": "used",
+   "used_at": "2026-12-08T18:16:37Z"
   },
   {
    "id": 17,
