@@ -89,7 +89,8 @@
   {
    "id": 15,
    "title": "How to plan for annual bills",
-   "status": "pending"
+   "status": "used",
+   "used_at": "2026-12-08T12:31:13Z"
   },
   {
    "id": 16,
