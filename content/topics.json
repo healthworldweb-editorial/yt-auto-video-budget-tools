@@ -101,7 +101,8 @@
   {
    "id": 17,
    "title": "How to do a no-spend week",
-   "status": "pending"
+   "status": "used",
+   "used_at": "2026-12-09T07:11:06Z"
   },
   {
    "id": 18,
