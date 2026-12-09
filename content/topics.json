@@ -107,7 +107,8 @@
   {
    "id": 18,
    "title": "How to read a bank statement",
-   "status": "pending"
+   "status": "used",
+   "used_at": "2026-12-09T12:59:17Z"
   },
   {
    "id": 19,
