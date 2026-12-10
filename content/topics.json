@@ -125,7 +125,8 @@
   {
    "id": 21,
    "title": "How to track cash spending",
-   "status": "pending"
+   "status": "used",
+   "used_at": "2026-12-10T13:03:43Z"
   },
   {
    "id": 22,
