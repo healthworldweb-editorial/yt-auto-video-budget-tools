@@ -149,7 +149,8 @@
   {
    "id": 25,
    "title": "How to avoid late fees with reminders",
-   "status": "pending"
+   "status": "used",
+   "used_at": "2026-12-11T18:44:35Z"
   },
   {
    "id": 26,
