@@ -137,7 +137,8 @@
   {
    "id": 23,
    "title": "How to review a budget every week in 10 minutes",
-   "status": "pending"
+   "status": "used",
+   "used_at": "2026-12-11T07:08:42Z"
   },
   {
    "id": 24,
