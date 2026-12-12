@@ -155,7 +155,8 @@
   {
    "id": 26,
    "title": "How to budget for holidays and gifts",
-   "status": "pending"
+   "status": "used",
+   "used_at": "2026-12-12T06:52:31Z"
   },
   {
    "id": 27,
@@ -318,6 +319,78 @@
   {
    "id": 54,
    "title": "How to list your monthly fixed expenses on paper",
+   "status": "pending",
+   "links": false
+  },
+  {
+   "id": 55,
+   "title": "How to check your credit score without hurting it",
+   "status": "pending",
+   "links": false
+  },
+  {
+   "id": 56,
+   "title": "How to calculate your debt to income ratio",
+   "status": "pending",
+   "links": false
+  },
+  {
+   "id": 57,
+   "title": "How to check your annual credit report annual report",
+   "status": "pending",
+   "links": false
+  },
+  {
+   "id": 58,
+   "title": "How to read your pay stub line by line",
+   "status": "pending",
+   "links": false
+  },
+  {
+   "id": 59,
+   "title": "How to calculate your true hourly wage",
+   "status": "pending",
+   "links": false
+  },
+  {
+   "id": 60,
+   "title": "How to prepare for a first meeting with a bank",
+   "status": "pending",
+   "links": false
+  },
+  {
+   "id": 61,
+   "title": "How to organize tax documents for the year",
+   "status": "pending",
+   "links": false
+  },
+  {
+   "id": 62,
+   "title": "How to set up a direct deposit split",
+   "status": "pending",
+   "links": false
+  },
+  {
+   "id": 63,
+   "title": "How to check for unclaimed property in your state",
+   "status": "pending",
+   "links": false
+  },
+  {
+   "id": 64,
+   "title": "How to calculate interest on a savings account",
+   "status": "pending",
+   "links": false
+  },
+  {
+   "id": 65,
+   "title": "How to list your assets and liabilities on paper",
+   "status": "pending",
+   "links": false
+  },
+  {
+   "id": 66,
+   "title": "How to track medical bills with an insurance statement",
    "status": "pending",
    "links": false
   }
