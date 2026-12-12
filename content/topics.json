@@ -161,7 +161,8 @@
   {
    "id": 27,
    "title": "What to do when the budget does not balance",
-   "status": "pending"
+   "status": "used",
+   "used_at": "2026-12-12T12:30:05Z"
   },
   {
    "id": 28,
