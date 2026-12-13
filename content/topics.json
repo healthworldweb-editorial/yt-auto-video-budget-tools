@@ -185,8 +185,9 @@
   {
    "id": 31,
    "title": "How to estimate utility bills for a new home",
-   "status": "pending",
-   "links": false
+   "status": "used",
+   "links": false,
+   "used_at": "2026-12-13T18:21:34Z"
   },
   {
    "id": 32,
