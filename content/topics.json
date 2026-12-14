@@ -199,8 +199,9 @@
   {
    "id": 33,
    "title": "How to pause subscriptions before you travel",
-   "status": "pending",
-   "links": false
+   "status": "used",
+   "links": false,
+   "used_at": "2026-12-14T13:13:02Z"
   },
   {
    "id": 34,
