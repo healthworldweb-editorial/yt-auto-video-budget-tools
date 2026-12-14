@@ -206,8 +206,9 @@
   {
    "id": 34,
    "title": "How to find hidden fees on bank statements",
-   "status": "pending",
-   "links": false
+   "status": "used",
+   "links": false,
+   "used_at": "2026-12-14T18:55:21Z"
   },
   {
    "id": 35,
