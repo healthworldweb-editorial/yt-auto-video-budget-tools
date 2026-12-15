@@ -227,8 +227,9 @@
   {
    "id": 37,
    "title": "How to calculate the cost of eating out",
-   "status": "pending",
-   "links": false
+   "status": "used",
+   "links": false,
+   "used_at": "2026-12-15T18:43:07Z"
   },
   {
    "id": 38,
