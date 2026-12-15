@@ -331,6 +331,18 @@ def covered():
     return sum(min(fdur(f), max(6.0, dur / max(1, len(clips)) + 0.8)) for f in clips)
 def fdur(f):
     return float(subprocess.check_output(["ffprobe","-v","error","-show_entries","format=duration","-of","csv=p=0",f]).decode())
+def clip_static_window(f):
+    """Full-span pre-render screen with the post gate's metric: return the first 6s window below MIN_CLIP_MOTION, else None. A clip that passes here cannot create a static window in the render."""
+    d = fdur(f)
+    t0 = 0
+    while t0 + 6 <= d:
+        mw = motion(f, 6, t0)
+        if mw < MIN_CLIP_MOTION: return (t0, mw)
+        t0 += 6
+    if d > 7 and (d % 6) > 1:
+        mw = motion(f, 6, d - 6)
+        if mw < MIN_CLIP_MOTION: return (d - 6, mw)
+    return None
 qorder = {}
 rejected = []
 def collect(queries, judge=True):
@@ -344,8 +356,9 @@ def collect(queries, judge=True):
                 fn = f"{CLIPS}/{hit['id']}.mp4"
                 if not os.path.exists(fn): dl(url, fn)
                 seen.add(hit["id"])
+                sw = clip_static_window(fn)
+                if sw: log("GATE motion: dropped clip with static window", hit["id"], q, "at %ds (%.2f)" % sw); continue
                 mv = motion(fn)
-                if mv < MIN_CLIP_MOTION: log("GATE motion: dropped static clip", hit["id"], q, "%.2f" % mv); continue
                 ok, why = relevant(fn, q) if judge else (True, "soft fallback: motion+tag match only")
                 log("GATE relevance:", "KEEP" if ok else "REJECT", hit["id"], q, "|", why)
                 if not ok: rejected.append((q, why)); continue
