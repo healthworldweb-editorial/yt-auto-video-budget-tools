@@ -213,8 +213,9 @@
   {
    "id": 35,
    "title": "How to check your credit report for free",
-   "status": "pending",
-   "links": false
+   "status": "used",
+   "links": false,
+   "used_at": "2026-12-15T07:11:44Z"
   },
   {
    "id": 36,
