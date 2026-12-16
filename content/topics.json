@@ -241,8 +241,9 @@
   {
    "id": 39,
    "title": "How to prepare your car for winter costs",
-   "status": "pending",
-   "links": false
+   "status": "used",
+   "links": false,
+   "used_at": "2026-12-16T12:11:52Z"
   },
   {
    "id": 40,
