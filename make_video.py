@@ -528,4 +528,7 @@ if publish_at:
 # 8. state for the next run
 json.dump({"last": {"run": n, "niche": niche, "product": product["name"], "topic_id": topic["id"], "video": f"https://youtu.be/{vid}", "privacy": privacy}},
           open("content/state.json", "w"), ensure_ascii=False, indent=1)
+if os.environ.get("GITHUB_RUN_ID") and re.fullmatch(r"[A-Za-z0-9_-]{11}", vid):
+    with open(f"{OUT}/backup-receipt.json", "w") as receipt:
+        json.dump({"workflow_run_id": os.environ["GITHUB_RUN_ID"], "video_id": vid}, receipt)
 log("run", n, "done; topics pending:", len(pending) - 1)
