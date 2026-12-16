@@ -248,8 +248,9 @@
   {
    "id": 40,
    "title": "How to track gift card balances easily",
-   "status": "pending",
-   "links": false
+   "status": "used",
+   "links": false,
+   "used_at": "2026-12-16T18:01:23Z"
   },
   {
    "id": 41,
