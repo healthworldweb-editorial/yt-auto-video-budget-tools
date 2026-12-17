@@ -255,8 +255,9 @@
   {
    "id": 41,
    "title": "How to cancel a gym membership politely",
-   "status": "pending",
-   "links": false
+   "status": "used",
+   "links": false,
+   "used_at": "2026-12-17T06:10:46Z"
   },
   {
    "id": 42,
