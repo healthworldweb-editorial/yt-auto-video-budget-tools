@@ -269,8 +269,9 @@
   {
    "id": 43,
    "title": "How to estimate your annual car insurance cost",
-   "status": "pending",
-   "links": false
+   "status": "used",
+   "links": false,
+   "used_at": "2026-12-17T18:00:50Z"
   },
   {
    "id": 44,
