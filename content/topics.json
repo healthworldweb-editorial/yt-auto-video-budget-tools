@@ -262,8 +262,9 @@
   {
    "id": 42,
    "title": "How to build a basic monthly calendar of bills",
-   "status": "pending",
-   "links": false
+   "status": "used",
+   "links": false,
+   "used_at": "2026-12-17T12:06:17Z"
   },
   {
    "id": 43,
