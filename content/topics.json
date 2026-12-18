@@ -290,8 +290,9 @@
   {
    "id": 46,
    "title": "How to store financial receipts securely at home",
-   "status": "pending",
-   "links": false
+   "status": "used",
+   "links": false,
+   "used_at": "2026-12-18T17:58:35Z"
   },
   {
    "id": 47,
