@@ -283,8 +283,9 @@
   {
    "id": 45,
    "title": "How to calculate your hourly pay after taxes",
-   "status": "pending",
-   "links": false
+   "status": "used",
+   "links": false,
+   "used_at": "2026-12-18T12:06:37Z"
   },
   {
    "id": 46,
