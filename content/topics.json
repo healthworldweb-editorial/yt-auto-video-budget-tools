@@ -276,8 +276,9 @@
   {
    "id": 44,
    "title": "How to spot duplicate charges on your bills",
-   "status": "pending",
-   "links": false
+   "status": "used",
+   "links": false,
+   "used_at": "2026-12-18T06:07:47Z"
   },
   {
    "id": 45,
