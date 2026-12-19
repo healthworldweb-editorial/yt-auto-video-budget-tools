@@ -297,8 +297,9 @@
   {
    "id": 47,
    "title": "How to plan for pet expenses in a monthly budget",
-   "status": "pending",
-   "links": false
+   "status": "used",
+   "links": false,
+   "used_at": "2026-12-19T06:00:29Z"
   },
   {
    "id": 48,
