@@ -1,0 +1,24 @@
+name: Budget gated publisher no-write proof
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: budget-gated-publisher
+  cancel-in-progress: false
+jobs:
+  no_write:
+    if: github.repository == 'healthworldweb-editorial/yt-auto-video-budget-tools' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 7
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Verify exact privately reviewed inputs and channel; no writes
+        env:
+          BUDGET_REVIEW_REPO_SSH_KEY: ${{ secrets.BUDGET_REVIEW_REPO_SSH_KEY }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: python3 -I budget_gate/run_isolated.py
