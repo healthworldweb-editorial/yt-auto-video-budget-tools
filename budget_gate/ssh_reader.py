@@ -13,7 +13,7 @@ from footage_guard import require,GateError
 
 JOURNAL='content/footage-ledger.json'; BRANCH='release-ledger'; CHANNEL='UCY7KUK_a39BsQ2ohaFUc6jQ'
 REMOTE='ssh://git@github.com/healthworldweb-editorial/budget-footage-review-private.git'
-REF=re.compile(r'(?:review-topic-[0-9]+|approval-topic-[0-9]+-qualification|approval-topic-[0-9]+-release|release-ledger)')
+REF=re.compile(r'(?:review-topic-[0-9]+|approval-topic-[0-9]+-qualification|approval-topic-[0-9]+-wire-qualification|approval-topic-[0-9]+-release|wire-qualification-ledger|release-ledger)')
 SHA=re.compile(r'[a-f0-9]{40}')
 
 
@@ -55,8 +55,9 @@ class SSHReader:
         require(len(data)==n,'private object data incomplete')
         return data
 
-    def read(self):
-        commit=self.fetch(BRANCH)
+    def read(self,branch=BRANCH):
+        require(branch in (BRANCH,'wire-qualification-ledger'),'unexpected ledger branch')
+        commit=self.fetch(branch)
         b=self.blob(commit,JOURNAL,2*1024*1024)
         l=json.loads(b)
         require(l.get('schema')==1 and l.get('channel')==CHANNEL and 'pending' in l,'wrong private ledger identity')
