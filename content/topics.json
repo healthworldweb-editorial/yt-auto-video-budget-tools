@@ -304,8 +304,9 @@
   {
    "id": 48,
    "title": "How to calculate the true cost of a daily coffee",
-   "status": "pending",
-   "links": false
+   "status": "used",
+   "links": false,
+   "used_at": "2026-12-19T08:13:49Z"
   },
   {
    "id": 49,
